@@ -1,0 +1,146 @@
+timestamp,app_used,app_category,duration_min,typing_speed_wpm,mouse_clicks,location,productivity_score,mood_label
+2025-01-01 06:01:00,Reddit,social_media,13,28.8,39,home,0.182,stressed
+2025-01-01 06:18:00,Gmail,communication,9,40.1,14,home,0.618,neutral
+2025-01-01 06:30:00,Chrome,utilities,1,32.2,1,home,0.414,neutral
+2025-01-01 06:42:00,Netflix,entertainment,45,9.4,86,home,0.028,neutral
+2025-01-01 07:37:00,Terminal,productivity,38,68.3,82,commute,0.921,neutral
+2025-01-01 08:17:00,Twitter,social_media,23,20.8,59,commute,0.2,stressed
+2025-01-01 08:50:00,Netflix,entertainment,42,5.0,71,home,0.15,neutral
+2025-01-01 09:44:00,Jupyter,productivity,39,58.1,103,office,0.84,happy
+2025-01-01 10:31:00,Jupyter,productivity,50,71.7,143,office,0.887,happy
+2025-01-01 11:35:00,VS Code,productivity,38,69.5,85,home,0.823,happy
+2025-01-01 12:16:00,TikTok,social_media,36,29.0,95,office,0.0,stressed
+2025-01-01 12:55:00,Spotify,entertainment,39,15.8,96,cafe,0.062,neutral
+2025-01-01 13:40:00,Instagram,social_media,21,16.5,63,office,0.064,neutral
+2025-01-01 14:03:00,Notion,productivity,45,54.2,94,home,0.912,happy
+2025-01-01 14:58:00,Settings,utilities,10,31.0,26,home,0.522,happy
+2025-01-01 15:20:00,Calculator,utilities,6,26.9,13,office,0.33,stressed
+2025-01-01 15:41:00,Twitch,entertainment,13,5.1,30,office,0.029,neutral
+2025-01-01 15:59:00,Jupyter,productivity,43,52.8,113,home,0.927,happy
+2025-01-01 16:48:00,Sleep Tracker,health,14,5.0,28,office,0.413,neutral
+2025-01-01 17:04:00,Slack,communication,10,36.5,24,office,0.455,stressed
+2025-01-01 17:27:00,Fitness Tracker,health,22,5.0,63,cafe,0.453,stressed
+2025-01-01 18:03:00,Spotify,entertainment,53,17.0,106,office,0.021,stressed
+2025-01-01 19:03:00,Notion,productivity,62,43.1,143,home,0.793,neutral
+2025-01-01 20:19:00,Zoom,communication,2,37.8,4,home,0.356,stressed
+2025-01-01 20:24:00,Fitness Tracker,health,11,7.9,30,home,0.598,neutral
+2025-01-01 20:41:00,Gmail,communication,40,32.9,75,home,0.462,stressed
+2025-01-01 21:32:00,Steam,entertainment,46,6.2,134,home,0.052,tired
+2025-01-01 22:30:00,Netflix,entertainment,27,8.1,54,home,0.0,tired
+2025-01-01 23:07:00,Twitter,social_media,32,15.9,95,home,0.095,tired
+2025-01-01 23:48:00,Spotify,entertainment,41,5.0,100,home,0.0,tired
+2025-01-02 00:32:00,Fitness Tracker,health,27,16.1,68,home,0.56,tired
+2025-01-02 01:06:00,Steam,entertainment,39,7.3,93,home,0.0,tired
+2025-01-02 02:00:00,Jupyter,productivity,43,35.0,124,home,0.724,stressed
+2025-01-02 02:47:00,Steam,entertainment,36,5.0,93,home,0.0,tired
+2025-01-02 03:37:00,Netflix,entertainment,42,10.4,106,home,0.0,tired
+2025-01-02 07:25:00,Fitness Tracker,health,25,5.0,68,commute,0.562,happy
+2025-01-02 08:05:00,Sleep Tracker,health,15,11.9,37,office,0.781,happy
+2025-01-02 08:26:00,Meditation App,health,24,8.5,50,home,0.656,neutral
+2025-01-02 08:57:00,Calculator,utilities,4,28.0,10,commute,0.429,neutral
+2025-01-02 09:04:00,Google Docs,productivity,45,75.3,113,home,0.779,neutral
+2025-01-02 09:58:00,Reddit,social_media,30,39.4,102,home,0.0,neutral
+2025-01-02 10:35:00,Sleep Tracker,health,23,5.6,49,office,0.459,happy
+2025-01-02 11:02:00,Google Docs,productivity,37,65.3,86,office,0.972,happy
+2025-01-02 11:41:00,Slack,communication,1,52.8,3,home,0.422,happy
+2025-01-02 11:45:00,Google Docs,productivity,37,63.7,127,home,0.664,happy
+2025-01-02 12:29:00,YouTube,social_media,15,18.7,49,office,0.059,stressed
+2025-01-02 12:51:00,Twitch,entertainment,38,8.5,139,office,0.0,neutral
+2025-01-02 13:38:00,Slack,communication,24,40.4,60,office,0.542,neutral
+2025-01-02 14:04:00,Settings,utilities,1,27.4,3,home,0.544,happy
+2025-01-02 14:11:00,VS Code,productivity,45,53.1,107,office,0.788,happy
+2025-01-02 14:59:00,Calculator,utilities,1,34.2,3,office,0.366,neutral
+2025-01-03 08:48:00,Meditation App,health,20,5.0,57,home,0.617,happy
+2025-01-03 09:10:00,Sleep Tracker,health,1,5.0,3,office,0.572,happy
+2025-01-03 09:22:00,YouTube,social_media,20,28.8,56,office,0.269,neutral
+2025-01-03 09:45:00,Notion,productivity,42,80.3,127,home,0.771,neutral
+2025-01-03 10:36:00,Jupyter,productivity,40,75.1,112,cafe,0.94,happy
+2025-01-03 11:26:00,Notion,productivity,38,58.0,128,office,0.815,happy
+2025-01-03 12:06:00,Zoom,communication,23,45.4,48,home,0.599,happy
+2025-01-03 12:43:00,Notion,productivity,40,67.7,117,office,0.822,happy
+2025-01-03 13:27:00,Chrome,utilities,1,32.2,2,office,0.372,happy
+2025-01-03 13:36:00,Instagram,social_media,21,21.2,51,cafe,0.088,neutral
+2025-01-03 14:06:00,Gmail,communication,22,45.5,62,office,0.521,neutral
+2025-01-03 14:36:00,Jupyter,productivity,45,60.8,113,office,0.874,happy
+2025-01-03 15:30:00,Discord,communication,19,37.2,55,office,0.733,happy
+2025-01-03 15:53:00,Jupyter,productivity,43,47.9,124,home,0.86,happy
+2025-01-03 16:48:00,Google Docs,productivity,31,53.6,82,home,0.678,happy
+2025-01-03 17:26:00,Notion,productivity,50,54.2,161,office,0.843,happy
+2025-01-03 18:25:00,Calculator,utilities,3,23.4,4,commute,0.506,neutral
+2025-01-03 18:32:00,Meditation App,health,17,5.0,34,commute,0.61,neutral
+2025-01-03 18:59:00,File Explorer,utilities,4,25.2,9,home,0.377,neutral
+2025-01-03 19:04:00,Instagram,social_media,11,23.2,35,home,0.074,tired
+2025-01-03 19:16:00,Spotify,entertainment,36,6.5,111,commute,0.119,stressed
+2025-01-03 19:53:00,Steam,entertainment,50,5.0,118,commute,0.0,stressed
+2025-01-03 20:47:00,Zoom,communication,23,21.6,43,home,0.558,stressed
+2025-01-04 06:34:00,Meditation App,health,17,5.0,53,cafe,0.483,happy
+2025-01-04 07:06:00,Sleep Tracker,health,18,5.0,48,home,0.524,neutral
+2025-01-04 07:28:00,Twitch,entertainment,51,8.5,125,library,0.0,stressed
+2025-01-04 08:23:00,Instagram,social_media,29,32.5,58,home,0.126,neutral
+2025-01-04 08:59:00,Zoom,communication,6,42.9,14,home,0.52,neutral
+2025-01-04 09:13:00,Instagram,social_media,2,28.7,4,cafe,0.05,stressed
+2025-01-04 09:26:00,Chrome,utilities,1,33.6,1,home,0.522,happy
+2025-01-04 09:39:00,Zoom,communication,11,48.1,30,library,0.722,happy
+2025-01-04 09:52:00,Gmail,communication,5,56.3,6,home,0.56,neutral
+2025-01-04 10:06:00,Microsoft Teams,communication,5,43.7,16,home,0.481,happy
+2025-01-04 10:14:00,Settings,utilities,1,47.1,3,home,0.44,neutral
+2025-01-04 10:29:00,VS Code,productivity,60,58.2,177,home,0.696,happy
+2025-01-04 11:43:00,Discord,communication,15,44.0,35,home,0.539,neutral
+2025-01-04 12:09:00,Discord,communication,8,39.9,20,library,0.461,neutral
+2025-01-04 12:19:00,Twitter,social_media,28,25.0,73,home,0.056,stressed
+2025-01-05 06:55:00,Calculator,utilities,1,40.3,1,commute,0.51,neutral
+2025-01-05 06:59:00,Fitness Tracker,health,9,5.9,10,home,0.594,neutral
+2025-01-05 07:15:00,Settings,utilities,1,28.2,2,commute,0.552,neutral
+2025-01-05 07:29:00,Twitch,entertainment,38,6.0,109,home,0.041,neutral
+2025-01-05 08:19:00,Calculator,utilities,12,32.5,33,home,0.229,neutral
+2025-01-05 08:36:00,Meditation App,health,16,6.9,52,commute,0.679,neutral
+2025-01-05 09:02:00,Chrome,utilities,6,34.2,16,cafe,0.415,neutral
+2025-01-05 09:09:00,Instagram,social_media,2,25.5,5,home,0.144,neutral
+2025-01-05 09:20:00,Discord,communication,28,46.9,70,home,0.365,happy
+2025-01-05 09:57:00,VS Code,productivity,42,69.9,107,library,0.878,neutral
+2025-01-05 10:41:00,Chrome,utilities,7,40.8,18,cafe,0.29,neutral
+2025-01-05 10:52:00,Microsoft Teams,communication,24,45.1,64,home,0.54,neutral
+2025-01-05 11:31:00,Spotify,entertainment,31,5.9,84,home,0.033,neutral
+2025-01-05 12:03:00,YouTube,social_media,37,22.0,82,home,0.026,neutral
+2025-01-05 12:51:00,Steam,entertainment,49,17.3,103,commute,0.055,stressed
+2025-01-06 06:16:00,Microsoft Teams,communication,16,45.8,21,home,0.684,happy
+2025-01-06 06:35:00,Settings,utilities,31,39.8,84,home,0.505,neutral
+2025-01-06 07:14:00,Fitness Tracker,health,17,5.0,58,office,0.574,neutral
+2025-01-06 07:46:00,Meditation App,health,16,5.0,40,commute,0.583,happy
+2025-01-06 08:12:00,Chrome,utilities,1,41.8,2,commute,0.463,happy
+2025-01-06 08:17:00,Sleep Tracker,health,1,5.0,2,commute,0.541,happy
+2025-01-06 08:33:00,Zoom,communication,3,48.8,5,office,0.549,happy
+2025-01-06 08:51:00,Twitter,social_media,23,31.9,54,commute,0.293,stressed
+2025-01-06 09:17:00,Terminal,productivity,45,63.0,115,home,0.818,neutral
+2025-01-06 10:14:00,Settings,utilities,11,32.8,27,office,0.387,neutral
+2025-01-06 10:38:00,Discord,communication,28,37.8,52,office,0.272,stressed
+2025-01-06 11:20:00,Jupyter,productivity,47,59.5,91,office,0.641,happy
+2025-01-06 12:18:00,VS Code,productivity,49,60.4,123,cafe,0.697,neutral
+2025-01-06 13:10:00,Steam,entertainment,32,10.2,60,office,0.0,neutral
+2025-01-06 13:44:00,Jupyter,productivity,53,58.7,139,office,0.666,happy
+2025-01-06 14:42:00,Jupyter,productivity,34,53.6,90,office,0.811,neutral
+2025-01-06 15:22:00,Google Docs,productivity,32,59.3,51,office,0.662,happy
+2025-01-06 16:08:00,Notion,productivity,30,58.9,78,office,0.528,neutral
+2025-01-06 16:43:00,Instagram,social_media,34,18.1,107,office,0.025,neutral
+2025-01-06 17:24:00,Notion,productivity,51,46.5,127,office,0.739,neutral
+2025-01-06 18:21:00,Gmail,communication,1,43.2,2,home,0.519,neutral
+2025-01-06 18:27:00,Google Docs,productivity,50,49.4,166,home,0.734,neutral
+2025-01-06 19:26:00,Microsoft Teams,communication,13,33.0,17,home,0.531,stressed
+2025-01-06 19:41:00,Netflix,entertainment,41,5.0,83,office,0.0,tired
+2025-01-06 20:34:00,Spotify,entertainment,45,15.7,105,home,0.0,tired
+2025-01-07 07:37:00,Discord,communication,16,52.1,60,commute,0.542,neutral
+2025-01-07 07:56:00,Slack,communication,11,51.7,25,commute,0.618,happy
+2025-01-07 08:22:00,Instagram,social_media,24,25.2,67,office,0.209,neutral
+2025-01-07 08:50:00,Gmail,communication,1,44.2,2,home,0.696,happy
+2025-01-07 08:57:00,Sleep Tracker,health,16,10.0,46,office,0.732,happy
+2025-01-07 09:20:00,Jupyter,productivity,29,73.1,74,home,0.814,happy
+2025-01-07 10:04:00,Meditation App,health,12,8.0,30,home,0.658,happy
+2025-01-07 10:29:00,Google Docs,productivity,30,63.2,94,home,0.856,happy
+2025-01-07 11:00:00,Google Docs,productivity,46,66.7,138,home,0.943,neutral
+2025-01-07 11:52:00,Calculator,utilities,1,38.0,2,home,0.499,happy
+2025-01-07 12:07:00,Twitter,social_media,18,23.1,40,office,0.314,happy
+2025-01-07 12:38:00,Instagram,social_media,16,23.1,33,office,0.157,stressed
+2025-01-07 12:55:00,Microsoft Teams,communication,4,45.6,13,office,0.519,neutral
+2025-01-07 13:13:00,Microsoft Teams,communication,13,54.4,28,office,0.433,happy
+2025-01-07 13:40:00,Twitter,social_media,41,20.4,89,office,0.0,stressed
+2025-01-07 14:32:00,Twitter,social_media,20,20.3,38,office,0.037,neutral
